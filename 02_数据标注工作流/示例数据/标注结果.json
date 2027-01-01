@@ -1,0 +1,173 @@
+[
+  {
+    "id": 1,
+    "data": {
+      "text": "林知远毕业于青岚技校。"
+    },
+    "meta": {
+      "source": "人工标注.json#1"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "e1_0",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 0,
+              "end": 3,
+              "text": "林知远",
+              "labels": [
+                "工匠人物"
+              ]
+            }
+          },
+          {
+            "id": "e1_1",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 6,
+              "end": 10,
+              "text": "青岚技校",
+              "labels": [
+                "教育机构"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "data": {
+      "text": "苏禾在工作室修复陶罐，苏禾逐片核对纹饰。"
+    },
+    "meta": {
+      "source": "大模型标注.json#1"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "e2_0",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 0,
+              "end": 2,
+              "text": "苏禾",
+              "labels": [
+                "工匠人物"
+              ]
+            }
+          },
+          {
+            "id": "e2_1",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 8,
+              "end": 10,
+              "text": "陶罐",
+              "labels": [
+                "物质资源"
+              ]
+            }
+          },
+          {
+            "id": "e2_2",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 11,
+              "end": 13,
+              "text": "苏禾",
+              "labels": [
+                "工匠人物"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "data": {
+      "text": "天慢慢亮了。"
+    },
+    "meta": {
+      "source": "大模型标注.json#3"
+    },
+    "annotations": [
+      {
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "data": {
+      "text": "2018年，林知远获得学士学位。"
+    },
+    "meta": {
+      "source": "大模型标注.json#4"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "e4_0",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 0,
+              "end": 5,
+              "text": "2018年",
+              "labels": [
+                "时间点"
+              ]
+            }
+          },
+          {
+            "id": "e4_1",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 6,
+              "end": 9,
+              "text": "林知远",
+              "labels": [
+                "工匠人物"
+              ]
+            }
+          },
+          {
+            "id": "e4_2",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 11,
+              "end": 15,
+              "text": "学士学位",
+              "labels": [
+                "教育背景"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

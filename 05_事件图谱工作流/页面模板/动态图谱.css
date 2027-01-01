@@ -1,0 +1,65 @@
+.toGraph{float:right;font-size:12px;margin:7px 0 0 12px;padding:2px 8px;color:var(--gold);border:0;background:#d0ab6412}
+section:has(.toGraph){display:flow-root}
+#atlas{display:grid;grid-template-columns:minmax(0,1fr) minmax(306px,29%);gap:16px;--aqua:#63dbc8;--sky:#81c6ff;--coral:#ff9477;--violet:#c5a7ff}
+#atlas:fullscreen{padding:18px;background:#061124;overflow:auto}
+#sky,#facts{position:relative;background:#0a192e;border:1px solid #314b66;border-radius:12px;min-width:0;overflow:hidden}
+#sky{display:flex;flex-direction:column}
+#sky .barhead,#atlas .legend,#atlas .scrub,#atlas .switch,#atlas .pair,#atlas .scale{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#sky .barhead{padding:12px 16px;border-bottom:1px solid #253e59;justify-content:space-between;background:#12243c}
+#atlas button{font-size:13px;padding:5px 10px;line-height:1.55;color:#c8daee}
+#atlas button:disabled{opacity:.45;cursor:default}
+#atlas button.active{color:#131e30;background:var(--gold);border-color:#ddbb7c}
+#atlas .switch{gap:0}
+#atlas .switch button{border-radius:5px 0 0 5px}
+#atlas .switch button+button{border-radius:0 5px 5px 0}
+#atlas .legend{font-size:12px;gap:14px;color:#c1cde0}
+#atlas .legend span:before{content:"";display:inline-block;background:var(--c);width:8px;height:8px;border-radius:50%;margin-right:5px;box-shadow:0 0 8px var(--c)}
+#field{position:relative;background:radial-gradient(ellipse at center,#143053 0%,#081831 52%,#050f20 92%);flex:1;display:grid;place-items:center;isolation:isolate}
+#web{display:block;width:100%;height:clamp(405px,calc(100vh - 350px),820px);user-select:none;touch-action:none;cursor:grab}
+#web:active{cursor:grabbing}
+#atlas:fullscreen #web{height:calc(100vh - 180px)}
+#web text{font-family:"Microsoft YaHei",sans-serif;pointer-events:none;paint-order:stroke;stroke:#09172a;stroke-width:3px;stroke-linejoin:round}
+#web .point{cursor:grab;outline:none}
+#web .point:hover .body,#web .point:focus-visible .body{stroke:white;stroke-width:2;filter:brightness(1.3)}
+#web .point:hover text,#web .point:focus-visible text{fill:white}
+#web .branch{transition:opacity .3s}
+#web .halo{animation:breathe 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+#web .appear{animation:unfold .46s ease-out both}
+@keyframes unfold{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes breathe{50%{opacity:.3;transform:scale(1.13)}}
+#atlas .scale{position:absolute;bottom:10px;right:12px;gap:4px}
+#atlas .scale button{padding:3px 9px;font-size:15px;background:#102038e6}
+#hint{position:absolute;top:10px;left:12px;max-width:76%;font-size:12px;color:#a0b9d4;pointer-events:none}
+#tip{position:absolute;pointer-events:none;max-width:min(280px,90%);border:1px solid #53759a;background:#081529f5;border-radius:6px;padding:6px 12px;z-index:4;box-shadow:0 6px 20px #02081599;overflow-wrap:anywhere}
+#atlas .scrub{border-top:1px solid #263e59;background:#11233c;padding:13px 15px}
+#atlas input[type=range]{flex:1;min-width:68px;accent-color:var(--gold);padding:0;cursor:pointer}
+#atlas #position{color:var(--gold);font:15px Georgia;min-width:46px;text-align:center}
+#facts{padding:20px;max-height:calc(clamp(480px,65vh,820px) + 122px);overflow:auto;scrollbar-width:thin;scrollbar-color:#405d79 #0a192e;background:linear-gradient(160deg,#142c48,#0b192d 65%)}
+@media(min-width:1001px){#facts{max-height:calc(clamp(405px,100vh - 350px,820px) + 122px)}}
+#atlas:fullscreen #facts{max-height:calc(100vh - 36px)}
+#facts .pair{justify-content:space-between;padding-bottom:14px;border-bottom:1px solid #35516a;margin-bottom:16px}
+#facts h2{font-size:24px}
+#facts h3{font:23px Georgia,"Microsoft YaHei";color:var(--gold);margin-bottom:10px}
+#facts h4{margin:10px 0 6px;font-size:18px;line-height:1.55}
+#facts .rel{display:grid;grid-template-columns:6em 1fr;gap:6px;width:100%;text-align:left;background:#112840;border:1px solid #29435b;margin-top:6px;overflow-wrap:anywhere}
+#facts .rel:hover,#facts .rel.chosen{border-color:var(--aqua);background:#123445}
+#facts .rel span{color:var(--aqua)}
+#facts h5{font-size:13px;color:#a6bfd9;margin:16px 0 5px;font-weight:400}
+#facts summary{color:#dbbf90}
+#facts details p{font-size:13px;line-height:1.75;overflow-wrap:anywhere}
+#facts .selectedSource{border-color:var(--aqua);color:#fff}
+#facts .graphType{font-size:12px;padding:3px 8px;border-radius:4px;background:#ffffff0c}
+#facts .factNav{display:flex;justify-content:space-between;margin-top:16px;gap:8px;flex-wrap:wrap}
+@media(max-width:1000px){#atlas{grid-template-columns:minmax(0,1fr)}#facts{max-height:none}#web{height:auto;aspect-ratio:860/630}#atlas:fullscreen #web{height:65vh}#atlas:fullscreen #facts{max-height:none}}
+@media(max-width:820px){.tabs{gap:1px}.tabs button{font-size:13px;letter-spacing:0}#sky .barhead,#atlas .scrub{padding:9px;gap:6px}#atlas .legend{gap:9px}#atlas button{padding:4px 7px}#web{margin:22px 0 34px}#atlas .scale{bottom:4px}#hint{top:4px;font-size:11px;max-width:96%}#facts{padding:14px}#atlas .scrub input{order:5;flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){#web .appear,#web .halo{animation:none}}
+
+
+#web .point.held{cursor:grabbing}
+#web .held .body{stroke:#fff;stroke-width:2.2;filter:drop-shadow(0 0 8px #ffebbb)}
+#web .thread,#web .spark{pointer-events:none}
+#web .spark{filter:drop-shadow(0 0 4px #fff3cc)}
+#atlas #where{font:15px Georgia,"Microsoft YaHei";color:#f6d391;min-width:86px;text-align:center}
+#atlas .scrub{justify-content:space-between}
+#web .appear{animation-duration:.28s}
+@media(max-width:520px){#atlas #where{min-width:0;font-size:12px}#atlas .scrub{gap:4px}}

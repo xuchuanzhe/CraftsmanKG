@@ -1,0 +1,51 @@
+[
+  {
+    "artisan": "林知远",
+    "source": "林知远技艺说明.txt",
+    "line_no": 1,
+    "text": "林知远在钳工岗位上负责零件装配。",
+    "entities": [
+      {
+        "text": "钳工",
+        "label": "职务",
+        "start": 4,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "artisan": "林知远",
+    "source": "林知远技艺说明.txt",
+    "line_no": 2,
+    "text": "林知远熟练掌握钳工技能。",
+    "entities": [
+      {
+        "text": "钳工技能",
+        "label": "技艺技能",
+        "start": 7,
+        "end": 11
+      }
+    ]
+  },
+  {
+    "artisan": "林知远",
+    "source": "林知远技艺说明.txt",
+    "line_no": 3,
+    "text": "林知远还学习了精密研磨。",
+    "entities": [
+      {
+        "text": "精密研磨",
+        "label": "技艺技能",
+        "start": 7,
+        "end": 11
+      }
+    ]
+  },
+  {
+    "artisan": "苏禾",
+    "source": "苏禾技艺说明.txt",
+    "line_no": 1,
+    "text": "苏禾的核心技艺是精密研磨。",
+    "entities": []
+  }
+]

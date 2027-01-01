@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "data": {
+      "text": "林知远毕业于青岚技校。"
+    },
+    "meta": {
+      "source": "人工示例"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "e1_0",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 0,
+              "end": 3,
+              "text": "林知远",
+              "labels": [
+                "工匠人物"
+              ]
+            }
+          },
+          {
+            "id": "e1_1",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 6,
+              "end": 10,
+              "text": "青岚技校",
+              "labels": [
+                "教育机构"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "text": "苏禾在工作室修复陶罐，苏禾逐片核对纹饰。",
+    "entities": [
+      {
+        "text": "苏禾",
+        "label": "工匠人物",
+        "occurrence": 1
+      },
+      {
+        "text": "陶罐",
+        "label": "物质资源",
+        "occurrence": 1
+      },
+      {
+        "text": "苏禾",
+        "label": "工匠人物",
+        "occurrence": 2
+      }
+    ]
+  },
+  {
+    "text": "林知远毕业于青岚技校。",
+    "entities": [
+      {
+        "text": "林知远",
+        "label": "工匠人物",
+        "occurrence": 1
+      },
+      {
+        "text": "青岚技校",
+        "label": "教育机构",
+        "occurrence": 1
+      }
+    ]
+  },
+  {
+    "text": "天慢慢亮了。",
+    "entities": []
+  },
+  {
+    "text": "2018年，林知远获得学士学位。",
+    "entities": [
+      {
+        "text": "2018年",
+        "label": "时间点",
+        "occurrence": 1
+      },
+      {
+        "text": "林知远",
+        "label": "工匠人物",
+        "occurrence": 1
+      },
+      {
+        "text": "学士学位",
+        "label": "教育背景",
+        "occurrence": 1
+      }
+    ]
+  }
+]

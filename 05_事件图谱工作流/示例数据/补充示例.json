@@ -1,0 +1,162 @@
+{
+  "timeline": {
+    "artisan": "苏禾",
+    "events": [
+      {
+        "id": "E001",
+        "event": "进入青岚机械厂",
+        "start": "2016",
+        "end": "2016",
+        "time_expr": "2016年",
+        "basis": "anchor",
+        "granularity": "year",
+        "reason": "原文写明年份",
+        "source": [
+          "202502苏禾.txt:1"
+        ],
+        "evidence": "2016年，苏禾进入青岚机械厂。"
+      },
+      {
+        "id": "E002",
+        "event": "入职青岚机械厂",
+        "start": "2016",
+        "end": "2016",
+        "time_expr": "2016年",
+        "basis": "anchor",
+        "granularity": "year",
+        "reason": "原文写明年份",
+        "source": [
+          "202502苏禾.txt:2"
+        ],
+        "evidence": "2016年，苏禾入职青岚机械厂。"
+      },
+      {
+        "id": "E003",
+        "event": "获青岚工艺奖",
+        "start": "2020",
+        "end": "2020",
+        "time_expr": "2020年",
+        "basis": "anchor",
+        "granularity": "year",
+        "reason": "原文写明年份",
+        "source": [
+          "202502苏禾.txt:3"
+        ],
+        "evidence": "2020年，苏禾获青岚工艺奖。"
+      },
+      {
+        "id": "E004",
+        "event": "青岚机械厂新建展厅",
+        "start": "2021",
+        "end": "2021",
+        "time_expr": "2021年",
+        "basis": "anchor",
+        "granularity": "year",
+        "reason": "原文写明年份",
+        "source": [
+          "202502苏禾.txt:4"
+        ],
+        "evidence": "2021年，青岚机械厂新建展厅。"
+      }
+    ],
+    "sources": [
+      "202502苏禾.txt"
+    ]
+  },
+  "ner": [
+    {
+      "source": "202502苏禾.txt",
+      "line_no": 1,
+      "text": "2016年，苏禾进入青岚机械厂。",
+      "entities": [
+        {
+          "text": "2016年",
+          "label": "时间点",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "text": "苏禾",
+          "label": "工匠人物",
+          "start": 6,
+          "end": 8
+        },
+        {
+          "text": "青岚机械厂",
+          "label": "企业",
+          "start": 10,
+          "end": 15
+        }
+      ]
+    },
+    {
+      "source": "202502苏禾.txt",
+      "line_no": 2,
+      "text": "2016年，苏禾入职青岚机械厂。",
+      "entities": [
+        {
+          "text": "2016年",
+          "label": "时间点",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "text": "苏禾",
+          "label": "工匠人物",
+          "start": 6,
+          "end": 8
+        },
+        {
+          "text": "青岚机械厂",
+          "label": "企业",
+          "start": 10,
+          "end": 15
+        }
+      ]
+    },
+    {
+      "source": "202502苏禾.txt",
+      "line_no": 3,
+      "text": "2020年，苏禾获青岚工艺奖。",
+      "entities": [
+        {
+          "text": "2020年",
+          "label": "时间点",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "text": "苏禾",
+          "label": "工匠人物",
+          "start": 6,
+          "end": 8
+        },
+        {
+          "text": "青岚工艺奖",
+          "label": "荣誉",
+          "start": 9,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "source": "202502苏禾.txt",
+      "line_no": 4,
+      "text": "2021年，青岚机械厂新建展厅。",
+      "entities": [
+        {
+          "text": "2021年",
+          "label": "时间点",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "text": "青岚机械厂",
+          "label": "企业",
+          "start": 6,
+          "end": 11
+        }
+      ]
+    }
+  ]
+}

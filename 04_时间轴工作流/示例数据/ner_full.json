@@ -1,0 +1,103 @@
+[
+ {
+  "text": "2018年，林知远进入青岚机械厂。",
+  "source": "202501林知远.txt",
+  "line_no": 1,
+  "entities": [
+   {
+    "text": "2018年",
+    "label": "时间点",
+    "start": 0,
+    "end": 5
+   },
+   {
+    "text": "林知远",
+    "label": "工匠人物",
+    "start": 6,
+    "end": 9
+   },
+   {
+    "text": "青岚机械厂",
+    "label": "企业",
+    "start": 11,
+    "end": 16
+   }
+  ]
+ },
+ {
+  "text": "两年后，林知远带队完成第一台样机。",
+  "source": "202501林知远.txt",
+  "line_no": 2,
+  "entities": [
+   {
+    "text": "两年后",
+    "label": "时间段",
+    "start": 0,
+    "end": 3
+   },
+   {
+    "text": "林知远",
+    "label": "工匠人物",
+    "start": 4,
+    "end": 7
+   }
+  ]
+ },
+ {
+  "text": "林知远在车间工作了五年。",
+  "source": "202501林知远.txt",
+  "line_no": 3,
+  "entities": [
+   {
+    "text": "林知远",
+    "label": "工匠人物",
+    "start": 0,
+    "end": 3
+   },
+   {
+    "text": "五年",
+    "label": "时间段",
+    "start": 9,
+    "end": 11
+   }
+  ]
+ },
+ {
+  "text": "后来，林知远开始指导学徒。",
+  "source": "202501林知远.txt",
+  "line_no": 4,
+  "entities": [
+   {
+    "text": "林知远",
+    "label": "工匠人物",
+    "start": 3,
+    "end": 6
+   },
+   {
+    "text": "学徒",
+    "label": "其他人物",
+    "start": 10,
+    "end": 12
+   }
+  ]
+ },
+ {
+  "text": "1992年，青岚机械厂成立。",
+  "source": "202501林知远.txt",
+  "line_no": 5,
+  "entities": [
+   {
+    "text": "1992年",
+    "label": "时间点",
+    "start": 0,
+    "end": 5
+   },
+   {
+    "text": "青岚机械厂",
+    "label": "企业",
+    "start": 6,
+    "end": 11
+   }
+  ]
+ }
+]

@@ -1,0 +1,83 @@
+{
+ "artisan": "林知远",
+ "sources": [
+  "202501林知远.txt"
+ ],
+ "sentence_count": 5,
+ "anchor_count": 2,
+ "chunk_count": 1,
+ "pre_consolidate_count": 3,
+ "event_count": 3,
+ "span_count": 1,
+ "excluded_count": 1,
+ "events": [
+  {
+   "start": "2018",
+   "end": "2018",
+   "granularity": "year",
+   "time_expr": "2018年",
+   "event": "进入青岚机械厂",
+   "basis": "anchor",
+   "reason": "原句明确写出入厂年份",
+   "source": [
+    "202501林知远.txt:1"
+   ],
+   "evidence": "2018年，林知远进入青岚机械厂。",
+   "id": "E001"
+  },
+  {
+   "start": "2020",
+   "end": "2020",
+   "granularity": "year",
+   "time_expr": "两年后",
+   "event": "带队完成第一台样机",
+   "basis": "inferred",
+   "reason": "第 1 行给出入厂年份 2018，第 2 行写“两年后”，2018 + 2 = 2020。",
+   "source": [
+    "202501林知远.txt:2",
+    "202501林知远.txt:1"
+   ],
+   "evidence": "两年后，林知远带队完成第一台样机。",
+   "id": "E002"
+  },
+  {
+   "start": null,
+   "end": null,
+   "granularity": "unknown",
+   "time_expr": "后来",
+   "event": "开始指导学徒",
+   "basis": "uncertain",
+   "reason": "“后来”没有说明间隔多久。",
+   "source": [
+    "202501林知远.txt:4"
+   ],
+   "evidence": "后来，林知远开始指导学徒。",
+   "id": "E003"
+  }
+ ],
+ "spans": [
+  {
+   "start": null,
+   "end": null,
+   "granularity": "unknown",
+   "time_expr": "五年",
+   "event": "在车间工作",
+   "basis": "uncertain",
+   "reason": "只说明持续时间，起止年份未知。",
+   "source": [
+    "202501林知远.txt:3"
+   ],
+   "evidence": "林知远在车间工作了五年。"
+  }
+ ],
+ "excluded": [
+  {
+   "time_expr": "1992年",
+   "source": [
+    "202501林知远.txt:5"
+   ],
+   "reason": "工厂成立，主体为企业。",
+   "evidence": "1992年，青岚机械厂成立。"
+  }
+ ]
+}

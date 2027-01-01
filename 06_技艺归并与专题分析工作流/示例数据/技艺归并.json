@@ -1,0 +1,61 @@
+[
+  {
+    "artisan": "林知远",
+    "category": "机械加工",
+    "skill": "钳工",
+    "primary_method": "自动归并",
+    "confidence": "中",
+    "vote_count": 2,
+    "vote_ratio": 0.667,
+    "votes": {
+      "钳工": 2,
+      "精密研磨": 1
+    },
+    "candidate": "钳工",
+    "terms": [
+      {
+        "term": "钳工",
+        "skill": "钳工",
+        "source": "林知远技艺说明.txt:1"
+      },
+      {
+        "term": "钳工技能",
+        "skill": "钳工",
+        "source": "林知远技艺说明.txt:2"
+      },
+      {
+        "term": "精密研磨",
+        "skill": "精密研磨",
+        "source": "林知远技艺说明.txt:3"
+      }
+    ],
+    "secondary_skills": [
+      {
+        "category": "机械加工",
+        "skill": "精密研磨",
+        "basis": "另有精密研磨学习经历",
+        "source": "林知远技艺说明.txt:3",
+        "excerpt": "林知远还学习了精密研磨。"
+      }
+    ],
+    "source": "林知远技艺说明.txt:1",
+    "excerpt": "林知远在钳工岗位上负责零件装配。",
+    "basis": "候选词“钳工”命中词表，合计 2 票"
+  },
+  {
+    "artisan": "苏禾",
+    "category": "机械加工",
+    "skill": "精密研磨",
+    "primary_method": "原文补录",
+    "confidence": "待核",
+    "vote_count": 0,
+    "vote_ratio": 0,
+    "votes": {},
+    "candidate": null,
+    "terms": [],
+    "secondary_skills": [],
+    "basis": "原文明确指出核心技艺",
+    "source": "苏禾技艺说明.txt:1",
+    "excerpt": "苏禾的核心技艺是精密研磨。"
+  }
+]

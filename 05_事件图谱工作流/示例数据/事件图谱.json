@@ -1,0 +1,242 @@
+{
+  "林知远": [
+    {
+      "id": "林知远-E001",
+      "subject": "林知远",
+      "type": "岗位任职事件",
+      "title": "进入青岚机械厂",
+      "start": "2018",
+      "end": "2018",
+      "granularity": "year",
+      "records": [
+        {
+          "id": "E001",
+          "title": "进入青岚机械厂",
+          "basis": "anchor",
+          "expression": "2018年",
+          "reason": "原句明确写出入厂年份",
+          "refs": [
+            "202501林知远.txt:1"
+          ],
+          "originalStart": "2018",
+          "originalEnd": "2018",
+          "originalType": "岗位任职事件",
+          "subject": "林知远",
+          "note": null
+        }
+      ],
+      "sources": {
+        "202501林知远.txt:1": "2018年，林知远进入青岚机械厂。"
+      },
+      "links": [
+        {
+          "role": "任职机构",
+          "label": "企业",
+          "value": "青岚机械厂",
+          "refs": [
+            "202501林知远.txt:1"
+          ]
+        }
+      ],
+      "originalIds": [
+        "林知远-E001"
+      ],
+      "notes": [],
+      "issues": [],
+      "rejected": []
+    },
+    {
+      "id": "林知远-E002",
+      "subject": "林知远",
+      "type": "任务执行事件",
+      "title": "带队完成第一台样机",
+      "start": "2020",
+      "end": "2020",
+      "granularity": "year",
+      "records": [
+        {
+          "id": "E002",
+          "title": "带队完成第一台样机",
+          "basis": "inferred",
+          "expression": "两年后",
+          "reason": "第 1 行给出入厂年份 2018，第 2 行写“两年后”，2018 + 2 = 2020。",
+          "refs": [
+            "202501林知远.txt:2",
+            "202501林知远.txt:1"
+          ],
+          "originalStart": "2020",
+          "originalEnd": "2020",
+          "originalType": "任务执行事件",
+          "subject": "林知远",
+          "note": null
+        }
+      ],
+      "sources": {
+        "202501林知远.txt:2": "两年后，林知远带队完成第一台样机。",
+        "202501林知远.txt:1": "2018年，林知远进入青岚机械厂。"
+      },
+      "links": [],
+      "originalIds": [
+        "林知远-E002"
+      ],
+      "notes": [],
+      "issues": [],
+      "rejected": []
+    },
+    {
+      "id": "林知远-E003",
+      "subject": "林知远",
+      "type": "师徒传承事件",
+      "title": "开始指导学徒",
+      "start": null,
+      "end": null,
+      "granularity": "unknown",
+      "records": [
+        {
+          "id": "E003",
+          "title": "开始指导学徒",
+          "basis": "uncertain",
+          "expression": "后来",
+          "reason": "“后来”没有说明间隔多久。",
+          "refs": [
+            "202501林知远.txt:4"
+          ],
+          "originalStart": null,
+          "originalEnd": null,
+          "originalType": "师徒传承事件",
+          "subject": "林知远",
+          "note": null
+        }
+      ],
+      "sources": {
+        "202501林知远.txt:4": "后来，林知远开始指导学徒。"
+      },
+      "links": [
+        {
+          "role": "徒弟",
+          "label": "其他人物",
+          "value": "学徒",
+          "refs": [
+            "202501林知远.txt:4"
+          ]
+        }
+      ],
+      "originalIds": [
+        "林知远-E003"
+      ],
+      "notes": [],
+      "issues": [],
+      "rejected": []
+    }
+  ],
+  "苏禾": [
+    {
+      "id": "苏禾-E001",
+      "subject": "苏禾",
+      "type": "岗位任职事件",
+      "title": "进入青岚机械厂",
+      "start": "2016",
+      "end": "2016",
+      "granularity": "year",
+      "records": [
+        {
+          "id": "E001",
+          "title": "进入青岚机械厂",
+          "basis": "anchor",
+          "expression": "2016年",
+          "reason": "原文写明年份",
+          "refs": [
+            "202502苏禾.txt:1"
+          ],
+          "originalStart": "2016",
+          "originalEnd": "2016",
+          "originalType": "岗位任职事件",
+          "subject": "苏禾",
+          "note": null
+        },
+        {
+          "id": "E002",
+          "title": "入职青岚机械厂",
+          "basis": "anchor",
+          "expression": "2016年",
+          "reason": "原文写明年份",
+          "refs": [
+            "202502苏禾.txt:2"
+          ],
+          "originalStart": "2016",
+          "originalEnd": "2016",
+          "originalType": "岗位任职事件",
+          "subject": "苏禾",
+          "note": null
+        }
+      ],
+      "sources": {
+        "202502苏禾.txt:1": "2016年，苏禾进入青岚机械厂。",
+        "202502苏禾.txt:2": "2016年，苏禾入职青岚机械厂。"
+      },
+      "links": [
+        {
+          "role": "任职机构",
+          "label": "企业",
+          "value": "青岚机械厂",
+          "refs": [
+            "202502苏禾.txt:1",
+            "202502苏禾.txt:2"
+          ]
+        }
+      ],
+      "originalIds": [
+        "苏禾-E001",
+        "苏禾-E002"
+      ],
+      "notes": [],
+      "issues": [],
+      "rejected": []
+    },
+    {
+      "id": "苏禾-E003",
+      "subject": "苏禾",
+      "type": "表彰事件",
+      "title": "获青岚工艺奖",
+      "start": "2020",
+      "end": "2020",
+      "granularity": "year",
+      "records": [
+        {
+          "id": "E003",
+          "title": "获青岚工艺奖",
+          "basis": "anchor",
+          "expression": "2020年",
+          "reason": "原文写明年份",
+          "refs": [
+            "202502苏禾.txt:3"
+          ],
+          "originalStart": "2020",
+          "originalEnd": "2020",
+          "originalType": "表彰事件",
+          "subject": "苏禾",
+          "note": null
+        }
+      ],
+      "sources": {
+        "202502苏禾.txt:3": "2020年，苏禾获青岚工艺奖。"
+      },
+      "links": [
+        {
+          "role": "授予荣誉",
+          "label": "荣誉",
+          "value": "青岚工艺奖",
+          "refs": [
+            "202502苏禾.txt:3"
+          ]
+        }
+      ],
+      "originalIds": [
+        "苏禾-E003"
+      ],
+      "notes": [],
+      "issues": [],
+      "rejected": []
+    }
+  ]
+}

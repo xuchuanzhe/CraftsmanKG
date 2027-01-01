@@ -1,0 +1,84 @@
+{
+  "实体类别": [
+    "工匠人物",
+    "物质资源",
+    "时间点",
+    "技术成果",
+    "荣誉",
+    "时间段",
+    "职务",
+    "其他人物",
+    "企业",
+    "技术方向",
+    "地点",
+    "技艺技能",
+    "方法",
+    "任务内容",
+    "职称",
+    "头衔",
+    "项目",
+    "工作室",
+    "基层单位",
+    "教育机构",
+    "评选奖项",
+    "国家级机构",
+    "研究机构",
+    "知识产权",
+    "班组",
+    "赛事",
+    "政治荣誉",
+    "专业",
+    "学术成果",
+    "教育背景"
+  ],
+  "模型": {
+    "MacBERT+CRF": {
+      "base": "hfl/chinese-macbert-base",
+      "arch": "crf",
+      "legacy": "MacBERT_CRF_NER/checkpoints/macbert_crf",
+      "classes": 30
+    },
+    "RoBERTa+CRF": {
+      "base": "hfl/chinese-roberta-wwm-ext",
+      "arch": "crf",
+      "legacy": "RoBERTa_CRF_NER/checkpoints/roberta_crf",
+      "classes": 30
+    },
+    "BERT+BiLSTM+CRF": {
+      "base": "bert-base-chinese",
+      "arch": "bilstm",
+      "legacy": "BERT_BiLSTM_CRF_NER/checkpoints/bert_bilstm_crf",
+      "classes": 30
+    },
+    "BERT+CRF": {
+      "base": "bert-base-chinese",
+      "arch": "crf",
+      "legacy": "BERT_CRF_NER/checkpoints/bert_crf",
+      "classes": 34
+    },
+    "ERNIE+CRF": {
+      "base": "nghuyong/ernie-3.0-base-zh",
+      "arch": "crf",
+      "legacy": "ERNIE_CRF_NER/checkpoints/ernie_crf",
+      "classes": 34
+    },
+    "RoBERTa": {
+      "base": "hfl/chinese-roberta-wwm-ext",
+      "arch": "softmax",
+      "legacy": "RoBERTa_NER/checkpoints/roberta_ner",
+      "classes": 34
+    },
+    "BERT": {
+      "base": "bert-base-chinese",
+      "arch": "softmax",
+      "legacy": "BERT_NER/checkpoints/v2_bert",
+      "classes": 34
+    },
+    "BERT+W2NER": {
+      "base": "bert-base-chinese",
+      "arch": "w2ner",
+      "legacy": "BERT_W2NER_NER/checkpoints/bert_w2ner",
+      "classes": 30
+    }
+  }
+}
